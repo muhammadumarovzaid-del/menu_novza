@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ресторан Новза — национальная кухня и гостеприимство.">
+    <title>Ресторан Новза</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="reading-progress"></div>
+
+<header class="site-header">
+    <nav class="nav container">
+
+        <a href="#home" class="brand">
+            <span class="brand-mark">N</span>
+            <span>
+                <strong data-i18n="brand">РЕСТОРАН НОВЗА</strong>
+                <small data-i18n="tagline">ВКУС ТРАДИЦИЙ</small>
+            </span>
+        </a>
+
+        <div class="nav-links">
+            <a href="#home" data-i18n="home">Главная</a>
+            <a href="#about" data-i18n="about">О нас</a>
+            <a href="#menu" data-i18n="menu">Меню</a>
+            <a href="#contacts" data-i18n="contacts">Контакты</a>
+            <a href="#contacts" class="nav-order" data-i18n="contactUs">
+                Связаться с нами
+            </a>
+        </div>
+
+        <div class="language-switcher">
+            <button class="lang-btn active" data-lang="ru" aria-pressed="true">RU</button>
+            <button class="lang-btn" data-lang="uz" aria-pressed="false">UZ</button>
+            <button class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </nav>
+</header>
+
+<main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+        <div class="hero-image"></div>
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-content">
+
+            <div class="eyebrow">
+                <span class="eyebrow-line"></span>
+                <span data-i18n="heroLabel">ВКУС НАСТОЯЩИХ ТРАДИЦИЙ</span>
+            </div>
+
+            <h1 data-i18n-html="heroTitle">
+                Ресторан <em>Новза</em>
+            </h1>
+
+            <p data-i18n="heroDesc">
+                Место, где традиционная кухня встречается с уютной атмосферой,
+                а каждый гость чувствует себя как дома.
+            </p>
+
+            <div class="hero-actions">
+
+                <a href="#menu" class="button button-gold">
+                    <span data-i18n="viewMenu">Посмотреть меню</span> →
+                </a>
+
+                <a href="#about" class="text-link">
+                    <span data-i18n="learnMore">Узнать о нас</span> ↗
+                </a>
+
+            </div>
+
+            <div class="hero-note">
+                <span class="note-dot"></span>
+                <span data-i18n="heroNote">ВКУСНО. ТРАДИЦИОННО. С ДУШОЙ.</span>
+            </div>
+
+        </div>
+
+        <div class="hero-side-label" data-i18n="heroSide">
+            РЕСТОРАН НОВЗА · ТАШКЕНТ
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="intro section-pad" id="about">
+
+        <div class="container intro-grid">
+
+            <div class="intro-copy">
+                <span class="section-kicker" data-i18n="philosophy">
+                    НАША ФИЛОСОФИЯ
+                </span>
+
+                <h2 data-i18n-html="aboutTitle">
+                    Гостеприимство <em>в каждой детали</em>
+                </h2>
+            </div>
+
+            <div>
+                <p data-i18n="aboutDesc">
+                    Ресторан «Новза» — это место, где ценят вкус национальных
+                    блюд, уважение к традициям и тёплую атмосферу.
+                </p>
+
+                <a href="#menu" class="underlined-link">
+                    <span data-i18n="openMenu">Открыть меню</span> →
+                </a>
+            </div>
+
+            <div class="intro-stat">
+                <strong>100%</strong>
+                <span data-i18n="stat">
+                    Внимание к вкусу и гостеприимству
+                </span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MENU -->
+    <section class="menu-section section-pad" id="menu">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-kicker" data-i18n="ourMenu">
+                        НАШЕ МЕНЮ
+                    </span>
+
+                    <h2 data-i18n-html="menuTitle">
+                        Вкус, который <em>запоминается</em>
+                    </h2>
+                </div>
+
+                <p data-i18n="menuDesc">
+                    Попробуйте любимые блюда нашей кухни.
+                </p>
+
+            </div>
+
+            <div class="menu-filters">
+
+                <button class="filter-btn active" data-filter="all" data-i18n="all">
+                    Все блюда
+                </button>
+
+                <button class="filter-btn" data-filter="food" data-i18n="food">
+                    Основные блюда
+                </button>
+
+                <button class="filter-btn" data-filter="grill" data-i18n="grill">
+                    Мангал
+                </button>
+
+                <button class="filter-btn" data-filter="drinks" data-i18n="drinks">
+                    Напитки
+                </button>
+
+                <button class="filter-btn" data-filter="salad" data-i18n="salads">
+                    Салаты
+                </button>
+
+            </div>
+
+            <div class="menu-grid">
+
+                <!-- САМСА -->
+                <article class="menu-card" data-category="food">
+                    <div class="menu-photo">
+                        <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=900&q=85" alt="Самса" loading="lazy">
+                        <span class="photo-label" data-i18n="popular">ПОПУЛЯРНОЕ</span>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="dish-title">
+                            <h3 data-i18n="samsa">Тандырная самса</h3>
+                            <strong>12 000 <small data-i18n="currency">сум</small></strong>
+                        </div>
+                        <p data-i18n="samsaDesc">Ароматная выпечка с сочной начинкой и хрустящей корочкой.</p>
+                    </div>
+                </article>
+
+                <!-- ПЛОВ -->
+                <article class="menu-card" data-category="food">
+                    <div class="menu-photo">
+                        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=85" alt="Плов" loading="lazy">
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="dish-title">
+                            <h3 data-i18n="plov">Узбекский плов</h3>
+                            <strong>35 000 <small data-i18n="currency">сум</small></strong>
+                        </div>
+                        <p data-i18n="plovDesc">Традиционный плов с рисом, мясом, морковью и специями.</p>
+                    </div>
+                </article>
+
+                <!-- ШУРПА -->
+                <article class="menu-card" data-category="food">
+                    <div class="menu-photo">
+                        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85" alt="Шурпа" loading="lazy">
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="dish-title">
+                            <h3 data-i18n="shurpa">Шурпа</h3>
+                            <strong>28 000 <small data-i18n="currency">сум</small></strong>
+                        </div>
+                        <p data-i18n="shurpaDesc">Наваристый суп с мясом, овощами и ароматными специями.</p>
+                    </div>
+                </article>
+
+                <!-- МАНТЫ -->
+                <article class="menu-card" data-category="food">
+                    <div class="menu-photo">
+                        <img src="https://loremflickr.com/900/650/manti,dumplings,food?lock=11" alt="Манты" loading="lazy">
+                        <span class="photo-label" data-i18n="new">НОВИНКА</span>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="dish-title">
+                            <h3 data-i18n="manti">Манты</h3>
+                            <strong>32 000 <small data-i18n="currency">сум</small></strong>
+                        </div>
+                        <p data-i18n="mantiDesc">Нежное тесто с сочной мясной начинкой, приготовленное на пару.</p>
+                    </div>
+                </article>
+
+                <!-- ЛАГМАН -->
+                <article class="menu-card" data-category="food">
+                    <div class="menu-photo">
+                        <img src="https://loremflickr.com/900/650/lagman,noodles,food?lock=12" alt="Лагман" loading="lazy">
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="dish-title">
+                            <h3 data-i18n="lagman">Лагман</h3>
+                            <strong>30 000 <small data-i18n="currency">сум</small></strong>
+                        </div>
+                        <p data-i18n="lagmanDesc">Домашняя лапша с мясом, овощами и насыщенным соусом.</p>
+                    </div>
+                </article>
+
+                <!-- КАЗАН-КЕБАБ -->
+                <article class="menu-card" data-category="grill">
+                    <div class="menu-photo">
+                        <img src="https://loremflickr.com/900/650/kebab,potatoes,meat?lock=13" alt="Казан-кебаб" loading="lazy">
+                        <span class="photo-label" data-i18n="chefChoice">ВЫБОР ПОВАРА</span>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="dish-title">
+                            <h3 data-i18n="kazan">Казан-кебаб</h3>
+                            <strong>45 000 <small data-i18n="currency">сум</small></strong>
+                        </div>
+                        <p data-i18n="kazanDesc">Сочное мясо с золотистым картофелем и восточными специями.</p>
+                    </div>
+                </article>
+
+                <!-- НОРИН -->
+                <article class="menu-card" data-category="food">
+                    <div class="menu-photo">
+                        <img src="https://loremflickr.com/900/650/noodles,meat,uzbek?lock=14" alt="Норин" loading="lazy">
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="dish-title">
+                            <h3 data-i18n="norin">Норин</h3>
+                            <strong>35 000 <small data-i18n="currency">сум</small></strong>
+                        </div>
+                        <p data-i18n="norinDesc">Традиционное блюдо из тонко нарезанной лапши и мяса.</p>
+                    </div>
+                </article>
+
+                <!-- ЧУЧВАРА -->
+                <article class="menu-card" data-category="food">
+                    <div class="menu-photo">
+                        <img src="https://loremflickr.com/900/650/dumpling,soup,food?lock=15" alt="Чучвара" loading="lazy">
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="dish-title">
+                            <h3 data-i18n="chuchvara">Чучвара</h3>
+                            <strong>27 000 <small data-i18n="currency">сум</small></strong>
+                        </div>
+                        <p data-i18n="chuchvaraDesc">Маленькие пельмени в ароматном традиционном бульоне.</p>
+                    </div>
+                </article>
+
+                <!-- ШАШЛЫК -->
+                <article class="menu-card" data-category="grill">
+                    <div class="menu-photo">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=85" alt="Шашлык" loading="lazy">
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="dish-title">
+                            <h3 data-i18n="shashlik">Шашлык</h3>
+                            <strong>18 000 <small data-i18n="currency">сум</small></strong>
+                        </div>
+                        <p data-i18n="shashlikDesc">Сочное мясо с мангала с насыщенным ароматом дымка.</p>
+                    </div>
+                </article>
+
+                <!-- АЧИЧУК -->
+                <article class="menu-card" data-category="salad">
+                    <div class="menu-photo">
+                        <img src="https://loremflickr.com/900/650/tomato,onion,salad?lock=16" alt="Ачичук" loading="lazy">
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="dish-title">
+                            <h3 data-i18n="achichuk">Ачичук</h3>
+                            <strong>15 000 <small data-i18n="currency">сум</small></strong>
+                        </div>
+                        <p data-i18n="achichukDesc">Свежий национальный салат из помидоров, лука и зелени.</p>
+                    </div>
+                </article>
+
+                <!-- ЧАЙ -->
+                <article class="menu-card" data-category="drinks">
+                    <div class="menu-photo">
+                        <img src="https://img.magnific.com/premium-photo/glass-tea-with-spoon-it-cup-with-spoon-it_231794-4705.jpg?semt=ais_hybrid&w=740&q=80" alt="Чай" loading="lazy">
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="dish-title">
+                            <h3 data-i18n="tea">Чай</h3>
+                            <strong>6 000 <small data-i18n="currency">сум</small></strong>
+                        </div>
+                        <p data-i18n="teaDesc">Ароматный горячий чай для приятного завершения трапезы.</p>
+                    </div>
+                </article>
+
+                <!-- КОМПОТ -->
+                <article class="menu-card" data-category="drinks">
+                    <div class="menu-photo">
+                        <img src="https://images.unsplash.com/photo-1497534446932-c925b458314e?auto=format&fit=crop&w=800&q=85" alt="Компот" loading="lazy">
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="dish-title">
+                            <h3 data-i18n="compote">Компот</h3>
+                            <strong>14 000 <small data-i18n="currency">сум</small></strong>
+                        </div>
+                        <p data-i18n="compoteDesc">Освежающий напиток с приятным фруктовым вкусом.</p>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="menu-disclaimer" data-i18n="priceNote">
+                Цены представлены в демонстрационных целях и могут отличаться.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- STORY -->
+    <section class="story-section section-pad">
+
+        <div class="container story-grid">
+
+            <div class="story-image-wrap">
+
+                <img src="https://images.unsplash.com/photo-1555992336-03a23c7b20ee?auto=format&fit=crop&w=1100&q=85" alt="Интерьер ресторана" loading="lazy">
+
+                <div class="image-caption">
+                    <strong data-i18n="welcome">Добро пожаловать</strong>
+                    <span data-i18n="welcomeRestaurant">В ресторан «Новза»</span>
+                </div>
+
+            </div>
+
+            <div class="story-copy">
+
+                <span class="section-kicker" data-i18n="aboutRestaurant">
+                    О РЕСТОРАНЕ
+                </span>
+
+                <h2 data-i18n-html="storyTitle">
+                    Традиции, которые <em>объединяют</em>
+                </h2>
+
+                <p data-i18n="storyDesc1">
+                    Хорошая еда — это больше, чем просто блюдо. Это общение,
+                    семейные встречи и приятные моменты с близкими.
+                </p>
+
+                <p data-i18n="storyDesc2">
+                    Мы стремимся создать атмосферу, в которой каждый гость
+                    сможет отдохнуть и насладиться знакомыми вкусами.
+                </p>
+
+                <div class="story-points">
+
+                    <div><span>01</span><strong data-i18n="national">Национальная кухня</strong></div>
+                    <div><span>02</span><strong data-i18n="cozy">Уютная атмосфера</strong></div>
+                    <div><span>03</span><strong data-i18n="hospitality">Гостеприимство</strong></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CHEF -->
+    <section class="chef-section">
+
+        <div class="container chef-grid">
+
+            <div class="chef-copy">
+
+                <span class="section-kicker" data-i18n="kitchenSecret">
+                    СЕКРЕТ НАШЕЙ КУХНИ
+                </span>
+
+                <h2 data-i18n-html="chefTitle">
+                    В каждом блюде — <em>частичка традиций</em>
+                </h2>
+
+                <p data-i18n="chefDesc">
+                    Особое внимание мы уделяем вкусу, качеству и подаче.
+                    Ведь именно детали делают обычный обед приятным событием.
+                </p>
+
+                <span class="chef-signature" data-i18n="signature">
+                    С теплом, ресторан «Новза»
+                </span>
+
+            </div>
+
+            <div class="chef-photo">
+                <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=1100&q=85" alt="Повар" loading="lazy">
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACTS -->
+    <section class="contact-section section-pad" id="contacts">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-kicker" data-i18n="waiting">
+                        МЫ ЖДЁМ ВАС
+                    </span>
+
+                    <h2 data-i18n-html="contactTitle">
+                        Будем рады <em>вашему визиту</em>
+                    </h2>
+                </div>
+
+                <p data-i18n="contactDesc">
+                    Свяжитесь с нами или приходите в гости.
+                </p>
+
+            </div>
+
+            <div class="contact-grid">
+
+                <div class="contact-card">
+                    <span class="contact-icon">⌖</span>
+                    <small data-i18n="address">НАШ АДРЕС</small>
+                    <strong data-i18n="addressValue">
+                        Ташкент, Чиланзар, 5-й квартал, дом 12
+                    </strong>
+                    <span data-i18n="country">Узбекистан</span>
+                </div>
+
+                <div class="contact-card">
+                    <span class="contact-icon">☎</span>
+                    <small data-i18n="phone">ТЕЛЕФОН</small>
+                    <strong>
+                        <a href="tel:+998901234567">+998 (90) 123-45-67</a>
+                    </strong>
+                    <span data-i18n="callUs">Позвоните нам</span>
+                </div>
+
+                <div class="contact-card">
+                    <span class="contact-icon">◷</span>
+                    <small data-i18n="hours">ВРЕМЯ РАБОТЫ</small>
+                    <strong>08:00 — 22:00</strong>
+                    <span data-i18n="everyDay">Каждый день</span>
+                </div>
+
+            </div>
+
+            <div class="contact-bottom">
+
+                <div>
+                    <h3 data-i18n="seeYou">До встречи в «Новзе»!</h3>
+                    <p data-i18n="family">Будем рады видеть вас и ваших близких.</p>
+                </div>
+
+                <a href="tel:+998901234567" class="button button-dark">
+                    <span data-i18n="callButton">Позвонить нам</span> →
+                </a>
+
+            </div>
+
+            <p class="demo-warning" data-i18n="demoWarning">
+                Контактные данные в этом проекте демонстрационные.
+                Перед публикацией замените их на реальные.
+            </p>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+
+    <div class="container footer-inner">
+
+        <a href="#home" class="brand footer-brand">
+
+            <span class="brand-mark">N</span>
+
+            <span>
+                <strong data-i18n="brand">РЕСТОРАН НОВЗА</strong>
+                <small data-i18n="tagline">ВКУС ТРАДИЦИЙ</small>
+            </span>
+
+        </a>
+
+        <span>
+            © <span id="year"></span>
+            <span data-i18n="copyright">
+                Ресторан Новза. Все права защищены.
+            </span>
+        </span>
+
+        <a href="#home" class="back-top">
+            <span data-i18n="backTop">Наверх</span> ↑
+        </a>
+
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
